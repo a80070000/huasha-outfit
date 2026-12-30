@@ -1,19 +1,25 @@
 {
-  "name": "diana",
-  "date": "2026-12-30",
-  "outfit_id": "diana-2026-12-30",
-  "videos": {
-    "idle": "https://muse.ai/files/1417005154839624/4094978224131001/3ij4m9v08gftuaim55aq3eiy/video-idle.mp4",
-    "working": "https://muse.ai/files/1417005154839624/2585625658585912/eiu0y6alyfql7k77e5ryjx60/video-working.mp4",
-    "waking": "https://muse.ai/files/1417005154839624/1538908941444307/ynowalhutqslw22w84rshkmt/video-waking.mp4",
-    "making": "https://muse.ai/files/1417005154839624/1889927495522446/sv45bvc69w5ogs9wx1zd06kk/video-making.mp4",
-    "milestone": "https://muse.ai/files/1417005154839624/2025849578384744/bna5di2l89qtnmfl2m9250by/video-milestone.mp4"
-  },
-  "sha256": {
-    "idle": "f784dcef60b7f64bc63eb43204e6f1f4fc034e1771edc49e947ba10d2f7607ee",
-    "working": "913da63ca53c6c3fd59c5dd0f91428fc83562c2b40b6cb747d668c635de19f30",
-    "waking": "0b244e1bc004dd826bddd063a84ae3b4b677128eaff03df1ee02e9e8b1623fcc",
-    "making": "bdc529c587ce1e450ae8054461e08d1bdc42b4c789d7486f6d6d2e8efdb653b4",
-    "milestone": "4f47e5936a93aa35f7632e5e7573b53ad7a13e49002e0e2ff9c64a0abae0da28"
-  }
+  "version": 2,
+  "outfits": [
+    {
+      "name": "diana",
+      "date": "2026-12-30",
+      "outfit_id": "diana-2026-12-30",
+      "videos": {
+        "idle": "https://muse.ai/files/1417005154839624/4094978224131001/3ij4m9v08gftuaim55aq3eiy/video-idle.mp4",
+        "working": "https://muse.ai/files/1417005154839624/2585625658585912/eiu0y6alyfql7k77e5ryjx60/video-working.mp4",
+        "waking": "https://muse.ai/files/1417005154839624/1538908941444307/ynowalhutqslw22w84rshkmt/video-waking.mp4",
+        "making": "https://muse.ai/files/1417005154839624/1889927495522446/sv45bvc69w5ogs9wx1zd06kk/video-making.mp4",
+        "milestone": "https://muse.ai/files/1417005154839624/2025849578384744/bna5di2l89qtnmfl2m9250by/video-milestone.mp4"
+      },
+      "sha256": {
+        "idle": "f784dcef60b7f64bc63eb43204e6f1f4fc034e1771edc49e947ba10d2f7607ee",
+        "working": "913da63ca53c6c3fd59c5dd0f91428fc83562c2b40b6cb747d668c635de19f30",
+        "waking": "0b244e1bc004dd826bddd063a84ae3b4b677128eaff03df1ee02e9e8b1623fcc",
+        "making": "bdc529c587ce1e450ae8054461e08d1bdc42b4c789d7486f6d6d2e8efdb653b4",
+        "milestone": "4f47e5936a93aa35f7632e5e7573b53ad7a13e49002e0e2ff9c64a0abae0da28"
+      },
+      "effective_date": "2026-12-30"
+    }
+  ]
 }
